@@ -1,0 +1,5 @@
+{
+  "name": "LinguisStats - Corpus Analysis Suite",
+  "description": "A professional linguistic analysis tool for performing exact calculations on text corpora, featuring lexeme searching (regex/word), frequency analysis, and concordance metrics.",
+  "requestFramePermissions": []
+}
